@@ -1,1 +1,3 @@
-Welcome to the k8Studio wiki!
+Welcome to the k8Studio Documentation
+
+***
